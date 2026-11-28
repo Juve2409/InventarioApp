@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "664375356367",
+    "project_id": "inventario-app-aula-2",
+    "storage_bucket": "inventario-app-aula-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664375356367:android:f701a84fc8050226ffc0ba",
+        "android_client_info": {
+          "package_name": "com.sena.inventarioapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJl-t0RvYkLKmddww2MlnFFreIU6_Onzo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
